@@ -1,0 +1,1 @@
+Birds are kind of like [[normalization]], but with feathers.

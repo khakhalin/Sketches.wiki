@@ -1,0 +1,1 @@
+Custom footer. Can I link common pages here? Like [[Home]] and [[Bird]]s?

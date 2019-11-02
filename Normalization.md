@@ -1,0 +1,1 @@
+Normalization is like a [[bird]], but without the benefit of [[fly]]ing.
